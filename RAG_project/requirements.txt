@@ -1,0 +1,53 @@
+# ==========================================
+# 1. LLM & Orchestration
+# ==========================================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+
+# ==========================================
+# 2. Embeddings & NLP
+# ==========================================
+sentence-transformers
+transformers
+torch
+
+# ==========================================
+# 3. Vector Database
+# ==========================================
+chromadb
+faiss-cpu
+
+# ==========================================
+# 4. Document Loaders
+# ==========================================
+pypdf
+python-docx
+unstructured
+
+# ==========================================
+# 5. Backend / API
+# ==========================================
+fastapi
+uvicorn
+python-multipart
+
+# ==========================================
+# 6. Environment & Configuration
+# ==========================================
+python-dotenv
+pydantic
+
+# ==========================================
+# 7. Utilities
+# ==========================================
+numpy
+pandas
+tiktoken
+
+# ==========================================
+# 8. UI (Optional)
+# ==========================================
+streamlit
