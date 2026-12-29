@@ -1,0 +1,394 @@
+Contets
+GHAPTER1 INTRODUCTION TO ALGORITHMS
+1.1 Introduction
+1.2 Why study algorithms?
+1.3 Definitions
+1.4 Algorithms vs. Programs
+1.5 Algorithm Design Techniques
+1.6 Algorithm Classification
+1.7 Algorithm Analysis
+1.8 Formal and Informal Algorithm Analysis
+1.9 How to Calculate Running Time of an Algorithm? Dedicated
+to
+My Grandmother
+Late Smt Gauri Devi Agarwal
+1.10 Loop Invariants
+CHAPTER 2 GROWTH OF FUNCTIONS
+2.1 Complexity of Algorithms
+2.2 RAM Machine
+2.3 Best, Worst and Average - Case Complexity
+2.4 Growth Rate of Functions
+2.5 Asymptotic Analysis
+2.6 Analysing Algorithm Control Structures
+2.7 Logarithms and Exponents
+CHAPTER 3 RECURRENCES
+3.1 Introduction
+3.2 The Substitution Method
+1
+2
+4
+10
+11
+11
+13
+14
+14
+15
+17
+17
+23
+32
+35
+35
+36
+१२
+42
+3.3 The Iteration Method
+3.4 Master Method
+CHAPTER 4 ANALYBIS OF SIMPLE BORTING ALGORITHMS 55
+4.1 Bubble Sort
+4.2 Selection Sort
+4.3 Insertion Sort
+56
+59
+62
+☑
+ВНАРТER 5 MERBE SORT 65 GHAPTER 10 DICTIONARIES AND HASH TABLES 117
+5.1 Introduction 65 10.1 Dictionaries 117
+5.2 Analysis of Merge Sort 68 10.2 Log Files
+118
+5.3 Insertion Sort and Merge Sort 69 10.3 Hash Tables 118
+10.4 Hashing
+120
+СИАРТЕR 6 HEAP S0RT 73 10.5 Hash Functions 123
+6.1 Binary Heap 73 10.6 Universal Hashing
+125
+6.2 Heap Property 74 10.7 Hashing With Open Addressing
+125
+6.3 Height of a Heap
+6.4 Heapify
+6.5 Building a Heap
+6.6 Heap Sort Algorithm
+6.7 Heap-Insert
+6.8 Heap-Delete
+6.9 Heap-Extract-Max
+SHAPTER 7 QUICK SORT
+7.1 Introduction
+7.2 Partitioning the Array
+7.3 Performance of Quick Sort
+7.4 Versions of Quick Sort
+CHAPTER & SORTING IN LINEAR TIME
+75 10.8 Rehashing
+132
+77
+80 HAРТER 11 ELEMENTARY DATA STRUCTURES 135
+80 11.1 Introduction 135
+87 11.2 Abstract Data Typе 136
+88 11.3 Stack 138
+88 11.4 Queue 141
+11.5 Linked-List 144
+91
+11.6 Binary Tree
+145
+91
+92
+94
+98
+CHAPTER 12 BINARY SEARCH TREE
+12.1 Binary-Search-Tree Property
+147
+147
+12.2 Binary-Search-Tree Property vs Heap Property 148
+103 12.3 Querying a Binary Search Tree 149
+8.1 Stability
+8.2 Counting Sort
+8.3 Radix Sort
+104
+С HAPTER 13 AVL TREE 155
+104
+106 13.1 Introduction 155
+8.4 Bucket Sort
+CHAPTER 9 MEDIANS AND ORDER STATISTICS
+9.1 Selection Problem
+9.2 Finding Minimum (or Maximum)
+9.3 Finding Minimum & Maximum Simultaneously
+9.4 Selection of ith-order Statistic in Linear Time
+9.5 Worst-Case Linear-Time Order Statistics
+9.6 Choosing the Pivot
+107 13.2 Balance Factor 156
+13.3 Insertion in an AVL Search Tree 156
+111 13.4 Efficiency of AVL trees 164
+111
+111 G HAPTER 14 # SPLAY TREES 165
+112 14.1 Introduction 165
+112 14.2 Splaying
+166
+114 14.3 Splay vs. Move-to-root 168
+115
+i
+
+CHAPTER 15 RED-BLACK TREEB 171 CHAPTER 20 DATA ŠTRUGTURES FOR DISJOINT SETS 245
+20.1 Introduction 245 15.1 Introduction
+15.2 Operations on RB Trees
+15.3 Elementary Properties of Red-Black Tree
+171
+20.2 Disjoint-Set Operations 245
+173
+20.3 UNION-FIND Algorithm 246
+181
+20.4 Applications of Disjoint-set Data Structures 246
+20.5 Linked-list Representation of Disjoint Sets 247
+CHAPTER 16 AUGMENTING DATA STRUCTUREB 187 20.6 Disjoint-Set Forests 248
+16.1 Augmenting a red-black tree
+16.2 Retrieving an element with a given rank
+16.3 Determining the rank of an element
+16.4 Data Structure Maintenance
+187 20.7 Properties of Ranks 250
+188
+189 CHAPTER 21 DYNAMIC PROGRAMMING 253
+189 21.1 Introduction 253
+16.5 An Augmentation Strategy
+16.6 Interval trees
+190 21.2 Common Characteristics 255
+191 21.3 Matrix Multiplication 255
+21.4 Memoization 261
+CHAPTER 17 E-TREEB
+17.1 Introduction
+17.2 Definition of B-tree
+17.3 Searching for a Key k in a B-tree
+195 21.5 Longest common subsequence (LCS) 262
+195 CHAPTer 22 GREEDY ALGORITHME 271
+197
+22.1 Introduction 271
+198
+22.2 An Activity-Selection Problem 271
+17.4 Creating an Empty B-Tree 199
+22.3 Knapsack Problems 274
+17.5 How do we Search for a Predecessor ? 199
+22,4 Huffman Codes 277
+17.6 Inserting a Key into a B-tree 200
+22.5 Prefix Codes 278
+22.6 Greedy Algorithm for Constructing a Huffman Code
+279
+CHAPTER 18 BINOMIAL HEAPS 213 22.7 Activity or Task Scheduling Problem 281
+18.1 Mergeable Heaps 213 22.7 Travelling Sales Person Problem 283
+18.2 Binomial Trees and Binomial Heaps 214 22.9 Matroids 286
+18.3 Binomial Heaps 215 22.10 Minimum Spanning Tree
+287
+CHAPTER 23 BAOKTRACKING 289
+CHAPTER 19 FIBONACCI HEAPS 229
+23.1 Introduction 289
+19.1 Introduction
+19.2 Structure of Fibonacci Heaps
+19.3 Potential function
+19.4 Operations
+19.5 Bounding the Maximum Degree
+229 23.2 Recursive Maze Algorithm 291
+230 23.3 Hamiltonian Circuit Problem 292
+231 23.4 Subset-sum Problem 296
+232 23.5 N-Queens Problem 297
+242
+
+GHAPTER 24 BRANCH AND HOUN
+24.1 Introduction
+24.2 Live Node, Dead Node and Bounding Functions
+24.3 FIFO Branch-and-Bound Algorithm
+24.4 Least Cost (LC) Search
+301
+CHAPTER 29 ALL-PAIRS SHORTEST PATHE 357 301
+303 29.1 Introduction 357
+304 29.2 Matrix Multiplication 358
+305 29,3 The Floyd-Warshall Algorithm 358
+24.5 The 15-Puzzle: An Example
+24.6 Branch-and-Bound Algorithm for TSP
+24.7 Knapsack Problem
+24.8 Assignment Problem
+306 29.4 Transitive Closure 364
+308 29.5 Johnson's Algorithm 365
+308A
+308B CHAPTER 30 MAXIMUM FLOw 367
+30.1 Flow Networks and Flows СHАРTER 25 AMORTIZED ANALYBIS
+25.1 Introduction
+25.2 Aggregate Analysis
+25.3 Accounting Method or Taxation Method
+25.4 Potential Method
+CHAPTER TER 26 # ELEMENTARY GRAPHS ALBORITHMS
+26.1 Introduction
+26.2 How is a Graph Represented ?
+367
+309 30.2 Network Flow Problems 370
+309
+30.3 Residual Networks, Augmenting Paths, and Cuts 371
+310 30.4 Max-flow min-cut Theorem 374
+311 30.5 Ford-Fulkerson Algorithm 375
+312
+315 CHAPTER 1RTING NETWORKS 381
+315 31.1 Comparison Networks 381
+316 31.2 Bitonic Sorting Network 384
+26.3 Breadth First Search 318 31.3 Merging Network 385
+26.4 Depth First Search 323
+26.6 Topological Sort 328 GHAPTER2 ALGORITHMS FOR PARALLEL COMPUTERS 387
+26.7 Strongly Connected Components 329 32.1 Parallel Computing 387
+CHAPTER 27 MINIMUM SPANNING TREE 32.2 Why Use Parallel Computing? 389
+333
+271 Spanning Tree 32.3 von Neumann Architecture 389
+333
+272 Kruskal's Algorithm 32.4 Flynn's Classical Taxonomy 390
+334
+27.3 Prim's Algorithm 32.5 Parallel Algorithms 393
+337 32.6 Concurrent Versus Exclusive Memory Accesses 393
+CHAPTER 28 SINGLE-SOURCE SHORTEST PATHS 343 32.7 List Ranking by Pointer Jumping 394
+28.1 Introduction 32.8 The Euler-Tour Technique 395
+343
+28.2 Shortest Path: Existence 344 32.9 CRCW Algorithms Versus EREW Algorithms 397
+28.3 Representing Shortest Paths 345 32.10 Brent's Theorem 398
+28.4 Shortest Path: Properties 345
+28.5 Dijkstra's Algorithm GHAPTER 99 MATRIX OPERATIONS 401
+346
+28.6 The Bellman-Ford Algorithm 350 33.1 Introduction 401
+28.7 Single-source shortest paths in directed acyclie graphs 353 33.2 Operations on Matrices 403
+xii
+
+33.3 Strassen's Algorithm for Matrix Multiplication
+33.4 Solving Systems of Linear Equations
+33.5 Computing an LU decomposition
+33.6 Computing an LUP decomposition
+408 CHARTER 38 NP-COMPLETENESB 459
+410 38.1 Classes of Problems 459
+411
+38.2 The Class NP (Non Deterministic Polynomial) 461
+413
+38.3 NP-Completeness 462
+38.4 The Class co-NP 464
+GHAPTER 34 NUMBER-THEORETIC ALGORITHMв 417
+38.5 Satisfiability (SAT) 465
+34.1 Some Facts From Elementary Number Theory 417 38.6 Circuit Satisfiability 465
+34.2 Euclid's GCD Algorithm 419 38.7 Proving NP-Completeness 467
+34.3 The Chinese Remainder Theorem 421 38.8 Techniques for NP-complete Problem 468
+34.4 The RSA Public-key Cryptosystem 422 38.9 (Formula) Satisfiability 469
+38.10 3-CNF Satisfiability 471
+CHAPTER 35 POLYNOMIALS AND THE FFT 425 38.11 The Clique Problem 472
+35.1 Polynomial 425 38.12 The Vertex-cover Problem 474
+35.2 Representation of Polynomials 425 38.13 The Subset-Sum Problem 474
+35.3 Evaluating Polynomial Functions 426 38.14 The Hamiltonian-Cycle Problem 474
+35.4 Complex Roots of Unity 427 38.15 The traveling-Salesman Problem 475
+35.5 Discrete Fourier Transform 429
+35.6 Fast Fourier Transform (FFT) 429. ВНАРТER 39 APPROXIMATE ALOORITHMS 477
+39.1 Introduction 477
+CHAPTER 36 TRING MATCHING 433 39.2 Performance Ratios 478
+36.1 Introduction 433 39.3 Examples of Approximate Algorithms 479
+36.2 The Naive String-matching Algorithm 434
+363 The Rabin-Karp Algorithm 435 CHAРTER 40 RANDOMIZED ALGORITHнм
+483
+36.4 String Matching with Finite Automata 438 40.1 Introduction 483
+36.5 The Knuth-Morris-Pratt (KMP) Algorithm 439 40.2 Applications 484
+36.6 The Boyer-Moore Algorithm 441 40.3 Advantages and Disadvantages
+487
+CHAPTER 37 GOMPUTATIONAL GEOMETRY 445 BIBLIDGRAPHY 489
+37.1 Introduction 445
+37.2 Strengths and Limitations of Computational Geometry 446
+37.3 Polygons 446
+37.4 Convex Polygon 447
+37.5 Convex Hulls 448
+37.6 Graham's Scan Algorithm 449
+37.7 Jarvis's March Algorithm 456
+
+CHAPTER
+1
+Introduction to Algorithms
+1.1 Introduction
+A common man thinks that a computer can do anything and everything and it is very
+difficult to make people understand that it is not really the computer but the man behind computer
+who does the whole thing.
+In the modern world man feels just by entering what he wants to search into the computers
+he can get information as desired by him. He believes that, the computer does this. A common man
+rarely understands that a man made procedure called search has done the entire tire jjob and the only
+support provided by the computer is the execution speed and organized storage of information.
+In the above instance, a designer of the information system should know what one frequently
+searches for. He should make a structured organization of all those details to store in memory of
+the computer. Based on the requirement, the right information is brought out. This is accomplished
+through a set of instructions created by the designer of the information system to search the right
+information matching the requirement of the user. This set of instructions is termed as program.
+1.2 Why Study Algorithms?
+As the speed of processors increases, performance is frequently said to be less central than
+the other software quality characteristics (e.g., security, extensibility, re-usability, etc.) However,
+large problem sizes are common place in the area of computational science; which makes
+performance a very important factor. This is because longer computation time, to name a few,
+
+ALGORITHMS DESIGN AND ANALYSIS
+mean slower results, less through research, and higher cost of computation (if buying CPU hours
+from an external party). The study of algorithms, therefore, gives us a language to express performance as a function of problem size.
+1.3 Definitions
+The name 'Algorithm' is given after the name of Abu Ja'far Muhammad ibn Musa
+Al-Khwarizmi, Ninth Century, is defined as follows:
+An algorithm is a set ofrules for carrying out calculation eitherby hand or on a machine.
+An algorithmis a sequence of computational steps that transform the input into the output.
+.An algorithm is a sequence of operations performed on data that have to be organized
+in data structures.
+A finite set of instruction that specify a sequence of operations to be carried out in order
+to solve a specific problem or class of problems is called an algorithm.
+An algorithm is an abstraction of a program to be executed on a physical machine
+(model of computation).
+er meere "rertaning"eing to the procers tf mengaabtrected gaonnty to the oer a
+An algorithm must have the following properties:
+Finiteness. Algorithm mustcomplete after a finite number of instructions have been executed.
+◄Absence of ambiguity. Each step must be clearly defined,having only one interpretation.
+Definition of sequence. Each step must have a unique defined preceding and
+succeeding step.The first step (start step) and laststep (halt step) mustbe clearly noted.
+Input/output. Number and types of required inputs and results must be specified.
+Feasibility. It must be possible to perform each instruction.
+Let us try to present the scenario ofa manbrushing his own teeth asan algorithm as follows:
+Step 1. Take the brush
+Step 2. Put the paste on it
+Step 3. Start brushing
+Step 4. Clean
+Step 5. Wash
+Step 6. Stop
+If one goes through these 6 steps without being aware of the statement of the problem, he
+could possibly feel that this is the algorithm for cleaning a toilet. This is because of several
+ambiguities while comprehending every step. The step 1 may imply toothbrush, paintbrush, toilet
+brush etc. Such an ambiguity doesn't an instruction an algorithmic step. Thus every step should be
+made unambiguous, An unambiguous step is called 'definite instruction'. Even if the step 2 is
+rewritten as apply the toothpaste, to eliminate ambiguitiesyet the conflicts such as, where to apply the toothpaste and where iss the the source of the toothpaste, need to be resolved. Hence, the act of
+INTRODUCTION TO ALGORITHMS
+applying the toothpaste is not mentioned. Although unambiguous, such unrealizable steps can't be
+included as algorithmic instruction as they are not effective.
+The definiteness and effectiveness of an instruction implies the successful termination of
+that instruction. However the above two may not be sufficient to guarantee the termination of the
+algorithm. Therefore, while designing an algorithm care should be taken tak to provide a proper
+termination for algorithm.
+Characteristics of an Algorithm
+Every algorithm should have the following five characteristic features:
+1. Input 2. Output 3. Definiteness 4. Effectiveness 5. Termination
+Characteristics (1) and (2) require that an algorithm produces one or more outputs and have
+zero or more inputs that are externally supplied.
+According to characteristic (3) each operation must be definite meaning that it must be
+perfectly clear what should be done. Instructions such as "compute x/o" or "subtract 7 or 6 to x" are
+not permitted because it is not clear which of the two possibilities should be done or what the result
+is. That is definiteness means each instruction is clear and unambiguous. Characteristic (4) requires
+that each operation be effective that is each step must be such that it can be done by a person using
+pencil and paper in a finite amount of time.The (5) characteristic for algorithm is that it terminates
+after a finite number of operations. A related consideration is that the time for termination should
+be reasonably short.
+Therefore, an algorithm can be defined as a sequence of definite and effective instructions, while terminates with the production of correct output from the given input.
+In other words,viewed little more formally, an algorithm is a step-by-step formalizationof a
+mapping function to map input set onto an output set.
+1.4 Algorithms vs. Programs
+In computational theory, we distinguish between an algorithm and a program. Program does
+not have to satisfy the finiteness condition. For example, we can think of an operating system that continues in a "wait" loop until more jobs are entered. Such a program does not terminate unless the system
+crashes. Since our programs always terminate, we use "algorithm" and "program" interchangeably.
+Given a problem to solve, the
+design phase produces an algorithm
+and the implementation phase then
+produces a program that expresses
+the designed algorithm. So, the concrete expression of an algorithm in a
+particular programming language is
+called a program.
+(ROBLEM
+Algorithm 1 Program 1
+Algorithm 2 Program 2
+Algorithm k Program in
+Example:
+Problem Finding the largest value number among n numbers.
+Input The value of n and n numbers.
+Output The largest value number.
