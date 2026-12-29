@@ -5,7 +5,7 @@ langchain
 langchain-core
 langchain-community
 langchain-text-splitters
-langchain-openai
+langchain_openai
 
 # ==========================================
 # 2. Embeddings & NLP
